@@ -1,0 +1,511 @@
+2026-04-19 01:44:46.934 +05:00 [DBG] Connection id "0HNKT6GPK039L" accepted.
+2026-04-19 01:44:46.956 +05:00 [DBG] Connection id "0HNKT6GPK039L" started.
+2026-04-19 01:44:46.957 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5055/hubs/chat/negotiate?negotiateVersion=1 - null null
+2026-04-19 01:44:46.957 +05:00 [DBG] 1 candidate(s) found for the request path '/hubs/chat/negotiate'
+2026-04-19 01:44:46.958 +05:00 [DBG] Request matched endpoint '/hubs/chat/negotiate'
+2026-04-19 01:44:46.958 +05:00 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-04-19 01:44:46.958 +05:00 [DBG] The request has an origin header: 'http://localhost:4200'.
+2026-04-19 01:44:46.958 +05:00 [INF] CORS policy execution successful.
+2026-04-19 01:44:46.958 +05:00 [DBG] The request is a preflight request.
+2026-04-19 01:44:46.958 +05:00 [DBG] Connection id "0HNKT6GPK039L" completed keep alive response.
+2026-04-19 01:44:46.958 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5055/hubs/chat/negotiate?negotiateVersion=1 - 204 null null 1.8249ms
+2026-04-19 01:44:47.090 +05:00 [DBG] Connection id "0HNKT6GPK039M" accepted.
+2026-04-19 01:44:47.091 +05:00 [DBG] Connection id "0HNKT6GPK039M" started.
+2026-04-19 01:44:47.091 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5055/hubs/chat/negotiate?negotiateVersion=1 - null 0
+2026-04-19 01:44:47.091 +05:00 [DBG] 1 candidate(s) found for the request path '/hubs/chat/negotiate'
+2026-04-19 01:44:47.091 +05:00 [DBG] Request matched endpoint '/hubs/chat/negotiate'
+2026-04-19 01:44:47.091 +05:00 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-04-19 01:44:47.091 +05:00 [DBG] The request has an origin header: 'http://localhost:4200'.
+2026-04-19 01:44:47.091 +05:00 [INF] CORS policy execution successful.
+2026-04-19 01:44:47.093 +05:00 [DBG] Successfully validated the token.
+2026-04-19 01:44:47.093 +05:00 [DBG] AuthenticationScheme: Bearer was successfully authenticated.
+2026-04-19 01:44:47.093 +05:00 [DBG] Authorization was successful.
+2026-04-19 01:44:47.093 +05:00 [INF] Executing endpoint '/hubs/chat/negotiate'
+2026-04-19 01:44:47.094 +05:00 [DBG] New connection 4C05hJysPH0G0FKej7iQ_w created.
+2026-04-19 01:44:47.095 +05:00 [DBG] Sending negotiation response.
+2026-04-19 01:44:47.095 +05:00 [INF] Executed endpoint '/hubs/chat/negotiate'
+2026-04-19 01:44:47.095 +05:00 [DBG] Connection id "0HNKT6GPK039M" completed keep alive response.
+2026-04-19 01:44:47.095 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5055/hubs/chat/negotiate?negotiateVersion=1 - 200 316 application/json 4.1851ms
+2026-04-19 01:44:47.574 +05:00 [DBG] Connection id "0HNKT6GPK039N" accepted.
+2026-04-19 01:44:47.574 +05:00 [DBG] Connection id "0HNKT6GPK039N" started.
+2026-04-19 01:44:47.574 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/hubs/chat?id=ON5IgiRB6o0-yvRXeH66pg&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6ImRjMjZkOGNiLTI3MzItNDBhZi1iOGY3LWQ0ZDYzNzc5NzdiMyIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWUiOiJ0ZXN0IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoidGVzdEBjaGF0YXBwLmNvbSIsImp0aSI6ImU5Y2VlNjczLTFhNWYtNGJlNC04ZTBiLWFmYWI2Nzk2MTNiOCIsImV4cCI6MTc3NzExMDY3NCwiaXNzIjoiQ2hhdEFwcC5BUEkiLCJhdWQiOiJDaGF0QXBwLkNsaWVudCJ9.alk7flY-lL5235guLG1rHDM2QjCKBz9ECrqs2l_sKXY - null null
+2026-04-19 01:44:47.574 +05:00 [DBG] 1 candidate(s) found for the request path '/hubs/chat'
+2026-04-19 01:44:47.574 +05:00 [DBG] Request matched endpoint '/hubs/chat'
+2026-04-19 01:44:47.575 +05:00 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-04-19 01:44:47.575 +05:00 [DBG] The request has an origin header: 'http://localhost:4200'.
+2026-04-19 01:44:47.575 +05:00 [INF] CORS policy execution successful.
+2026-04-19 01:44:47.575 +05:00 [DBG] Successfully validated the token.
+2026-04-19 01:44:47.575 +05:00 [DBG] AuthenticationScheme: Bearer was successfully authenticated.
+2026-04-19 01:44:47.575 +05:00 [DBG] Authorization was successful.
+2026-04-19 01:44:47.575 +05:00 [INF] Executing endpoint '/hubs/chat'
+2026-04-19 01:44:47.576 +05:00 [DBG] Establishing new connection.
+2026-04-19 01:44:47.576 +05:00 [DBG] OnConnectedAsync started.
+2026-04-19 01:44:47.577 +05:00 [DBG] Socket opened using Sub-Protocol: 'null'.
+2026-04-19 01:44:47.636 +05:00 [DBG] Found protocol implementation for requested protocol: json.
+2026-04-19 01:44:47.636 +05:00 [DBG] Completed connection handshake. Using HubProtocol 'json'.
+2026-04-19 01:44:47.637 +05:00 [DBG] Entity Framework Core 8.0.10 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.10' with options: None
+2026-04-19 01:44:47.638 +05:00 [DBG] Creating DbConnection.
+2026-04-19 01:44:47.638 +05:00 [DBG] Created DbConnection. (0ms).
+2026-04-19 01:44:47.638 +05:00 [DBG] Opening connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:47.639 +05:00 [DBG] Opened connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:47.639 +05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-04-19 01:44:47.639 +05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 01:44:47.639 +05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 01:44:47.639 +05:00 [DBG] Executing DbCommand [Parameters=[@__get_Item_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[AvatarColor], [u].[CreatedAt], [u].[Email], [u].[IsOnline], [u].[LastSeen], [u].[PasswordHash], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__get_Item_0
+2026-04-19 01:44:47.664 +05:00 [INF] Executed DbCommand (25ms) [Parameters=[@__get_Item_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[AvatarColor], [u].[CreatedAt], [u].[Email], [u].[IsOnline], [u].[LastSeen], [u].[PasswordHash], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__get_Item_0
+2026-04-19 01:44:47.664 +05:00 [DBG] Context 'AppDbContext' started tracking 'User' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-04-19 01:44:47.664 +05:00 [DBG] Closing data reader to 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:47.664 +05:00 [DBG] A data reader for 'ChatAppDb' on server 'DESKTOP-USMAN' is being disposed after spending 0ms reading results.
+2026-04-19 01:44:47.664 +05:00 [DBG] Closing connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:47.664 +05:00 [DBG] Closed connection to database 'ChatAppDb' on server 'DESKTOP-USMAN' (0ms).
+2026-04-19 01:44:47.664 +05:00 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-04-19 01:44:47.664 +05:00 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-04-19 01:44:47.664 +05:00 [DBG] The unchanged property 'User.IsOnline' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-04-19 01:44:47.665 +05:00 [DBG] An entity of type 'User' tracked by 'AppDbContext' changed state from '"Unchanged"' to '"Modified"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-04-19 01:44:47.665 +05:00 [DBG] The unchanged property 'User.LastSeen' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-04-19 01:44:47.666 +05:00 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-04-19 01:44:47.666 +05:00 [DBG] Opening connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:47.666 +05:00 [DBG] Opened connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:47.666 +05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-04-19 01:44:47.666 +05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 01:44:47.666 +05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 01:44:47.666 +05:00 [DBG] Executing DbCommand [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = Boolean), @p1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Users] SET [IsOnline] = @p0, [LastSeen] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+2026-04-19 01:44:47.677 +05:00 [INF] Executed DbCommand (10ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = Boolean), @p1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Users] SET [IsOnline] = @p0, [LastSeen] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+2026-04-19 01:44:47.677 +05:00 [DBG] Closing data reader to 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:47.677 +05:00 [DBG] A data reader for 'ChatAppDb' on server 'DESKTOP-USMAN' is being disposed after spending 0ms reading results.
+2026-04-19 01:44:47.677 +05:00 [DBG] Closing connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:47.677 +05:00 [DBG] Closed connection to database 'ChatAppDb' on server 'DESKTOP-USMAN' (0ms).
+2026-04-19 01:44:47.677 +05:00 [DBG] An entity of type 'User' tracked by 'AppDbContext' changed state from '"Modified"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-04-19 01:44:47.677 +05:00 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-04-19 01:44:47.679 +05:00 [DBG] Opening connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:47.679 +05:00 [DBG] Opened connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:47.680 +05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-04-19 01:44:47.680 +05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 01:44:47.680 +05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 01:44:47.680 +05:00 [DBG] Executing DbCommand [Parameters=[@__userId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT CONVERT(varchar(36), [g].[GroupId])
+FROM [GroupMembers] AS [g]
+WHERE [g].[UserId] = @__userId_0
+2026-04-19 01:44:47.685 +05:00 [INF] Executed DbCommand (5ms) [Parameters=[@__userId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT CONVERT(varchar(36), [g].[GroupId])
+FROM [GroupMembers] AS [g]
+WHERE [g].[UserId] = @__userId_0
+2026-04-19 01:44:47.685 +05:00 [DBG] Closing data reader to 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:47.685 +05:00 [DBG] A data reader for 'ChatAppDb' on server 'DESKTOP-USMAN' is being disposed after spending 0ms reading results.
+2026-04-19 01:44:47.685 +05:00 [DBG] Closing connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:47.685 +05:00 [DBG] Closed connection to database 'ChatAppDb' on server 'DESKTOP-USMAN' (0ms).
+2026-04-19 01:44:47.686 +05:00 [DBG] 'AppDbContext' disposed.
+2026-04-19 01:44:47.686 +05:00 [DBG] Disposing connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:47.686 +05:00 [DBG] Disposed connection to database '' on server '' (0ms).
+2026-04-19 01:44:48.531 +05:00 [DBG] Connection id "0HNKT6GPK039N" received FIN.
+2026-04-19 01:44:48.531 +05:00 [DBG] Connection id "0HNKT6GPK039M" received FIN.
+2026-04-19 01:44:48.531 +05:00 [DBG] Connection id "0HNKT6GPK039L" received FIN.
+2026-04-19 01:44:48.531 +05:00 [DBG] Socket connection closed prematurely.
+System.Net.WebSockets.WebSocketException (0x80004005): The remote party closed the WebSocket connection without completing the close handshake.
+   at System.Net.WebSockets.ManagedWebSocket.ThrowEOFUnexpected()
+   at System.Net.WebSockets.ManagedWebSocket.EnsureBufferContainsAsync(Int32 minimumRequiredBytes, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.WebSockets.ManagedWebSocket.ReceiveAsyncPrivate[TResult](Memory`1 payloadBuffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Microsoft.AspNetCore.Http.Connections.Internal.Transports.WebSocketsServerTransport.StartReceiving(WebSocket socket)
+2026-04-19 01:44:48.532 +05:00 [DBG] Waiting for the application to finish sending data.
+2026-04-19 01:44:48.532 +05:00 [DBG] Connection id "0HNKT6GPK039N" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-04-19 01:44:48.533 +05:00 [DBG] Connection id "0HNKT6GPK039N" disconnecting.
+2026-04-19 01:44:48.533 +05:00 [DBG] Connection id "0HNKT6GPK039M" disconnecting.
+2026-04-19 01:44:48.533 +05:00 [DBG] Connection id "0HNKT6GPK039M" stopped.
+2026-04-19 01:44:48.533 +05:00 [DBG] Connection id "0HNKT6GPK039L" disconnecting.
+2026-04-19 01:44:48.533 +05:00 [DBG] Connection id "0HNKT6GPK039L" stopped.
+2026-04-19 01:44:48.533 +05:00 [DBG] Socket closed.
+2026-04-19 01:44:48.533 +05:00 [DBG] Connection id "0HNKT6GPK039M" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-04-19 01:44:48.533 +05:00 [DBG] Connection id "0HNKT6GPK039L" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-04-19 01:44:48.535 +05:00 [DBG] Entity Framework Core 8.0.10 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.10' with options: None
+2026-04-19 01:44:48.535 +05:00 [DBG] Creating DbConnection.
+2026-04-19 01:44:48.535 +05:00 [DBG] Created DbConnection. (0ms).
+2026-04-19 01:44:48.535 +05:00 [DBG] Opening connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:48.535 +05:00 [DBG] Opened connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:48.535 +05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-04-19 01:44:48.535 +05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 01:44:48.535 +05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 01:44:48.535 +05:00 [DBG] Executing DbCommand [Parameters=[@__get_Item_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[AvatarColor], [u].[CreatedAt], [u].[Email], [u].[IsOnline], [u].[LastSeen], [u].[PasswordHash], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__get_Item_0
+2026-04-19 01:44:48.541 +05:00 [INF] Executed DbCommand (5ms) [Parameters=[@__get_Item_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[AvatarColor], [u].[CreatedAt], [u].[Email], [u].[IsOnline], [u].[LastSeen], [u].[PasswordHash], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__get_Item_0
+2026-04-19 01:44:48.541 +05:00 [DBG] Context 'AppDbContext' started tracking 'User' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-04-19 01:44:48.541 +05:00 [DBG] Closing data reader to 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:48.541 +05:00 [DBG] A data reader for 'ChatAppDb' on server 'DESKTOP-USMAN' is being disposed after spending 0ms reading results.
+2026-04-19 01:44:48.541 +05:00 [DBG] Closing connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:48.542 +05:00 [DBG] Closed connection to database 'ChatAppDb' on server 'DESKTOP-USMAN' (0ms).
+2026-04-19 01:44:48.542 +05:00 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-04-19 01:44:48.542 +05:00 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-04-19 01:44:48.542 +05:00 [DBG] The unchanged property 'User.IsOnline' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-04-19 01:44:48.542 +05:00 [DBG] An entity of type 'User' tracked by 'AppDbContext' changed state from '"Unchanged"' to '"Modified"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-04-19 01:44:48.542 +05:00 [DBG] The unchanged property 'User.LastSeen' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-04-19 01:44:48.542 +05:00 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-04-19 01:44:48.542 +05:00 [DBG] Opening connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:48.543 +05:00 [DBG] Opened connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:48.543 +05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-04-19 01:44:48.543 +05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 01:44:48.543 +05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 01:44:48.543 +05:00 [DBG] Executing DbCommand [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = Boolean), @p1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Users] SET [IsOnline] = @p0, [LastSeen] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+2026-04-19 01:44:48.548 +05:00 [INF] Executed DbCommand (5ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = Boolean), @p1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Users] SET [IsOnline] = @p0, [LastSeen] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+2026-04-19 01:44:48.548 +05:00 [DBG] Closing data reader to 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:48.548 +05:00 [DBG] A data reader for 'ChatAppDb' on server 'DESKTOP-USMAN' is being disposed after spending 0ms reading results.
+2026-04-19 01:44:48.548 +05:00 [DBG] Closing connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:48.548 +05:00 [DBG] Closed connection to database 'ChatAppDb' on server 'DESKTOP-USMAN' (0ms).
+2026-04-19 01:44:48.549 +05:00 [DBG] An entity of type 'User' tracked by 'AppDbContext' changed state from '"Modified"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-04-19 01:44:48.549 +05:00 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-04-19 01:44:48.549 +05:00 [DBG] 'AppDbContext' disposed.
+2026-04-19 01:44:48.549 +05:00 [DBG] Disposing connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 01:44:48.549 +05:00 [DBG] Disposed connection to database '' on server '' (0ms).
+2026-04-19 01:44:48.549 +05:00 [DBG] OnConnectedAsync ending.
+2026-04-19 01:44:48.549 +05:00 [DBG] Removing connection ON5IgiRB6o0-yvRXeH66pg from the list of connections.
+2026-04-19 01:44:48.549 +05:00 [INF] Executed endpoint '/hubs/chat'
+2026-04-19 01:44:48.549 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/hubs/chat?id=ON5IgiRB6o0-yvRXeH66pg&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6ImRjMjZkOGNiLTI3MzItNDBhZi1iOGY3LWQ0ZDYzNzc5NzdiMyIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWUiOiJ0ZXN0IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoidGVzdEBjaGF0YXBwLmNvbSIsImp0aSI6ImU5Y2VlNjczLTFhNWYtNGJlNC04ZTBiLWFmYWI2Nzk2MTNiOCIsImV4cCI6MTc3NzExMDY3NCwiaXNzIjoiQ2hhdEFwcC5BUEkiLCJhdWQiOiJDaGF0QXBwLkNsaWVudCJ9.alk7flY-lL5235guLG1rHDM2QjCKBz9ECrqs2l_sKXY - 101 null null 975.3039ms
+2026-04-19 01:44:48.549 +05:00 [DBG] Connection id "0HNKT6GPK039N" stopped.
+2026-04-19 15:03:41.161 +05:00 [DBG] Connection id "0HNKT6GPK039O" accepted.
+2026-04-19 15:03:41.161 +05:00 [DBG] Connection id "0HNKT6GPK039O" started.
+2026-04-19 15:03:41.216 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5055/hubs/chat/negotiate?negotiateVersion=1 - null null
+2026-04-19 15:03:41.216 +05:00 [DBG] 1 candidate(s) found for the request path '/hubs/chat/negotiate'
+2026-04-19 15:03:41.217 +05:00 [DBG] Request matched endpoint '/hubs/chat/negotiate'
+2026-04-19 15:03:41.217 +05:00 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-04-19 15:03:41.217 +05:00 [DBG] The request has an origin header: 'http://localhost:4200'.
+2026-04-19 15:03:41.217 +05:00 [INF] CORS policy execution successful.
+2026-04-19 15:03:41.217 +05:00 [DBG] The request is a preflight request.
+2026-04-19 15:03:41.217 +05:00 [DBG] Connection id "0HNKT6GPK039O" completed keep alive response.
+2026-04-19 15:03:41.217 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5055/hubs/chat/negotiate?negotiateVersion=1 - 204 null null 0.802ms
+2026-04-19 15:03:41.239 +05:00 [DBG] Connection id "0HNKT6GPK039P" accepted.
+2026-04-19 15:03:41.240 +05:00 [DBG] Connection id "0HNKT6GPK039P" started.
+2026-04-19 15:03:41.288 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5055/hubs/chat/negotiate?negotiateVersion=1 - null 0
+2026-04-19 15:03:41.288 +05:00 [DBG] 1 candidate(s) found for the request path '/hubs/chat/negotiate'
+2026-04-19 15:03:41.288 +05:00 [DBG] Request matched endpoint '/hubs/chat/negotiate'
+2026-04-19 15:03:41.288 +05:00 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-04-19 15:03:41.288 +05:00 [DBG] The request has an origin header: 'http://localhost:4200'.
+2026-04-19 15:03:41.289 +05:00 [INF] CORS policy execution successful.
+2026-04-19 15:03:41.289 +05:00 [DBG] Successfully validated the token.
+2026-04-19 15:03:41.289 +05:00 [DBG] AuthenticationScheme: Bearer was successfully authenticated.
+2026-04-19 15:03:41.289 +05:00 [DBG] Authorization was successful.
+2026-04-19 15:03:41.289 +05:00 [INF] Executing endpoint '/hubs/chat/negotiate'
+2026-04-19 15:03:41.289 +05:00 [DBG] New connection 5IENZ0gZaofk9U9Z_wuXVQ created.
+2026-04-19 15:03:41.289 +05:00 [DBG] Sending negotiation response.
+2026-04-19 15:03:41.310 +05:00 [INF] Executed endpoint '/hubs/chat/negotiate'
+2026-04-19 15:03:41.310 +05:00 [DBG] Connection id "0HNKT6GPK039P" completed keep alive response.
+2026-04-19 15:03:41.310 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5055/hubs/chat/negotiate?negotiateVersion=1 - 200 316 application/json 22.1996ms
+2026-04-19 15:03:42.293 +05:00 [DBG] Connection id "0HNKT6GPK039P" received FIN.
+2026-04-19 15:03:42.293 +05:00 [DBG] Connection id "0HNKT6GPK039O" received FIN.
+2026-04-19 15:03:42.294 +05:00 [DBG] Connection id "0HNKT6GPK039P" disconnecting.
+2026-04-19 15:03:42.295 +05:00 [DBG] Connection id "0HNKT6GPK039P" stopped.
+2026-04-19 15:03:42.295 +05:00 [DBG] Connection id "0HNKT6GPK039O" disconnecting.
+2026-04-19 15:03:42.295 +05:00 [DBG] Connection id "0HNKT6GPK039O" stopped.
+2026-04-19 15:03:42.295 +05:00 [DBG] Connection id "0HNKT6GPK039P" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-04-19 15:03:42.295 +05:00 [DBG] Connection id "0HNKT6GPK039O" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-04-19 15:03:44.233 +05:00 [DBG] Connection id "0HNKT6GPK039Q" accepted.
+2026-04-19 15:03:44.233 +05:00 [DBG] Connection id "0HNKT6GPK039Q" started.
+2026-04-19 15:03:44.233 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/hubs/chat?id=HIbPQzeOzm5SSsXwTUdaNA&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6ImRjMjZkOGNiLTI3MzItNDBhZi1iOGY3LWQ0ZDYzNzc5NzdiMyIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWUiOiJ0ZXN0IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoidGVzdEBjaGF0YXBwLmNvbSIsImp0aSI6ImU5Y2VlNjczLTFhNWYtNGJlNC04ZTBiLWFmYWI2Nzk2MTNiOCIsImV4cCI6MTc3NzExMDY3NCwiaXNzIjoiQ2hhdEFwcC5BUEkiLCJhdWQiOiJDaGF0QXBwLkNsaWVudCJ9.alk7flY-lL5235guLG1rHDM2QjCKBz9ECrqs2l_sKXY - null null
+2026-04-19 15:03:44.233 +05:00 [DBG] 1 candidate(s) found for the request path '/hubs/chat'
+2026-04-19 15:03:44.234 +05:00 [DBG] Request matched endpoint '/hubs/chat'
+2026-04-19 15:03:44.234 +05:00 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-04-19 15:03:44.234 +05:00 [DBG] The request has an origin header: 'http://localhost:4200'.
+2026-04-19 15:03:44.234 +05:00 [INF] CORS policy execution successful.
+2026-04-19 15:03:44.234 +05:00 [DBG] Successfully validated the token.
+2026-04-19 15:03:44.234 +05:00 [DBG] AuthenticationScheme: Bearer was successfully authenticated.
+2026-04-19 15:03:44.234 +05:00 [DBG] Authorization was successful.
+2026-04-19 15:03:44.234 +05:00 [INF] Executing endpoint '/hubs/chat'
+2026-04-19 15:03:44.234 +05:00 [DBG] Establishing new connection.
+2026-04-19 15:03:44.237 +05:00 [DBG] OnConnectedAsync started.
+2026-04-19 15:03:44.252 +05:00 [DBG] Socket opened using Sub-Protocol: 'null'.
+2026-04-19 15:03:44.471 +05:00 [DBG] Found protocol implementation for requested protocol: json.
+2026-04-19 15:03:44.471 +05:00 [DBG] Completed connection handshake. Using HubProtocol 'json'.
+2026-04-19 15:03:44.472 +05:00 [DBG] Entity Framework Core 8.0.10 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.10' with options: None
+2026-04-19 15:03:44.473 +05:00 [DBG] Creating DbConnection.
+2026-04-19 15:03:44.473 +05:00 [DBG] Created DbConnection. (0ms).
+2026-04-19 15:03:44.473 +05:00 [DBG] Opening connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:03:44.473 +05:00 [DBG] Opened connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:03:44.473 +05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-04-19 15:03:44.473 +05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 15:03:44.473 +05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 15:03:44.474 +05:00 [DBG] Executing DbCommand [Parameters=[@__get_Item_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[AvatarColor], [u].[CreatedAt], [u].[Email], [u].[IsOnline], [u].[LastSeen], [u].[PasswordHash], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__get_Item_0
+2026-04-19 15:03:44.651 +05:00 [INF] Executed DbCommand (178ms) [Parameters=[@__get_Item_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[AvatarColor], [u].[CreatedAt], [u].[Email], [u].[IsOnline], [u].[LastSeen], [u].[PasswordHash], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__get_Item_0
+2026-04-19 15:03:44.652 +05:00 [DBG] Context 'AppDbContext' started tracking 'User' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-04-19 15:03:44.652 +05:00 [DBG] Closing data reader to 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:03:44.652 +05:00 [DBG] A data reader for 'ChatAppDb' on server 'DESKTOP-USMAN' is being disposed after spending 0ms reading results.
+2026-04-19 15:03:44.652 +05:00 [DBG] Closing connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:03:44.652 +05:00 [DBG] Closed connection to database 'ChatAppDb' on server 'DESKTOP-USMAN' (0ms).
+2026-04-19 15:03:44.652 +05:00 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-04-19 15:03:44.652 +05:00 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-04-19 15:03:44.652 +05:00 [DBG] The unchanged property 'User.IsOnline' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-04-19 15:03:44.683 +05:00 [DBG] An entity of type 'User' tracked by 'AppDbContext' changed state from '"Unchanged"' to '"Modified"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-04-19 15:03:44.683 +05:00 [DBG] The unchanged property 'User.LastSeen' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-04-19 15:03:44.683 +05:00 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-04-19 15:03:44.719 +05:00 [DBG] Opening connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:03:44.719 +05:00 [DBG] Opened connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:03:44.719 +05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-04-19 15:03:44.720 +05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 15:03:44.720 +05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 15:03:44.720 +05:00 [DBG] Executing DbCommand [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = Boolean), @p1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Users] SET [IsOnline] = @p0, [LastSeen] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+2026-04-19 15:03:44.823 +05:00 [INF] Executed DbCommand (103ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = Boolean), @p1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Users] SET [IsOnline] = @p0, [LastSeen] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+2026-04-19 15:03:44.824 +05:00 [DBG] Closing data reader to 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:03:44.824 +05:00 [DBG] A data reader for 'ChatAppDb' on server 'DESKTOP-USMAN' is being disposed after spending 0ms reading results.
+2026-04-19 15:03:44.824 +05:00 [DBG] Closing connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:03:44.824 +05:00 [DBG] Closed connection to database 'ChatAppDb' on server 'DESKTOP-USMAN' (0ms).
+2026-04-19 15:03:44.824 +05:00 [DBG] An entity of type 'User' tracked by 'AppDbContext' changed state from '"Modified"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-04-19 15:03:44.824 +05:00 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-04-19 15:03:44.825 +05:00 [DBG] Opening connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:03:44.826 +05:00 [DBG] Opened connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:03:44.826 +05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-04-19 15:03:44.826 +05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 15:03:44.826 +05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 15:03:44.826 +05:00 [DBG] Executing DbCommand [Parameters=[@__userId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT CONVERT(varchar(36), [g].[GroupId])
+FROM [GroupMembers] AS [g]
+WHERE [g].[UserId] = @__userId_0
+2026-04-19 15:03:44.887 +05:00 [INF] Executed DbCommand (61ms) [Parameters=[@__userId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT CONVERT(varchar(36), [g].[GroupId])
+FROM [GroupMembers] AS [g]
+WHERE [g].[UserId] = @__userId_0
+2026-04-19 15:03:44.888 +05:00 [DBG] Closing data reader to 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:03:44.888 +05:00 [DBG] A data reader for 'ChatAppDb' on server 'DESKTOP-USMAN' is being disposed after spending 0ms reading results.
+2026-04-19 15:03:44.888 +05:00 [DBG] Closing connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:03:44.888 +05:00 [DBG] Closed connection to database 'ChatAppDb' on server 'DESKTOP-USMAN' (0ms).
+2026-04-19 15:03:44.888 +05:00 [DBG] 'AppDbContext' disposed.
+2026-04-19 15:03:44.888 +05:00 [DBG] Disposing connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:03:44.889 +05:00 [DBG] Disposed connection to database '' on server '' (0ms).
+2026-04-19 15:26:24.031 +05:00 [DBG] Connection id "0HNKT6GPK039Q" received FIN.
+2026-04-19 15:26:24.032 +05:00 [DBG] Socket connection closed prematurely.
+System.Net.WebSockets.WebSocketException (0x80004005): The remote party closed the WebSocket connection without completing the close handshake.
+   at System.Net.WebSockets.ManagedWebSocket.ThrowEOFUnexpected()
+   at System.Net.WebSockets.ManagedWebSocket.EnsureBufferContainsAsync(Int32 minimumRequiredBytes, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.WebSockets.ManagedWebSocket.ReceiveAsyncPrivate[TResult](Memory`1 payloadBuffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Microsoft.AspNetCore.Http.Connections.Internal.Transports.WebSocketsServerTransport.StartReceiving(WebSocket socket)
+2026-04-19 15:26:24.033 +05:00 [DBG] Waiting for the application to finish sending data.
+2026-04-19 15:26:24.033 +05:00 [DBG] Connection id "0HNKT6GPK039Q" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-04-19 15:26:24.033 +05:00 [DBG] Connection id "0HNKT6GPK039Q" disconnecting.
+2026-04-19 15:26:24.033 +05:00 [DBG] Socket closed.
+2026-04-19 15:26:24.035 +05:00 [DBG] Entity Framework Core 8.0.10 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.10' with options: None
+2026-04-19 15:26:24.037 +05:00 [DBG] Creating DbConnection.
+2026-04-19 15:26:24.037 +05:00 [DBG] Created DbConnection. (0ms).
+2026-04-19 15:26:24.037 +05:00 [DBG] Opening connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:26:24.158 +05:00 [DBG] Opened connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:26:24.158 +05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-04-19 15:26:24.158 +05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 15:26:24.158 +05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 15:26:24.159 +05:00 [DBG] Executing DbCommand [Parameters=[@__get_Item_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[AvatarColor], [u].[CreatedAt], [u].[Email], [u].[IsOnline], [u].[LastSeen], [u].[PasswordHash], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__get_Item_0
+2026-04-19 15:26:24.190 +05:00 [INF] Executed DbCommand (31ms) [Parameters=[@__get_Item_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[AvatarColor], [u].[CreatedAt], [u].[Email], [u].[IsOnline], [u].[LastSeen], [u].[PasswordHash], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__get_Item_0
+2026-04-19 15:26:24.190 +05:00 [DBG] Context 'AppDbContext' started tracking 'User' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-04-19 15:26:24.190 +05:00 [DBG] Closing data reader to 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:26:24.190 +05:00 [DBG] A data reader for 'ChatAppDb' on server 'DESKTOP-USMAN' is being disposed after spending 0ms reading results.
+2026-04-19 15:26:24.190 +05:00 [DBG] Closing connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:26:24.191 +05:00 [DBG] Closed connection to database 'ChatAppDb' on server 'DESKTOP-USMAN' (0ms).
+2026-04-19 15:26:24.191 +05:00 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-04-19 15:26:24.191 +05:00 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-04-19 15:26:24.191 +05:00 [DBG] The unchanged property 'User.IsOnline' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-04-19 15:26:24.191 +05:00 [DBG] An entity of type 'User' tracked by 'AppDbContext' changed state from '"Unchanged"' to '"Modified"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-04-19 15:26:24.191 +05:00 [DBG] The unchanged property 'User.LastSeen' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-04-19 15:26:24.191 +05:00 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-04-19 15:26:24.191 +05:00 [DBG] Opening connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:26:24.191 +05:00 [DBG] Opened connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:26:24.191 +05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-04-19 15:26:24.191 +05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 15:26:24.191 +05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 15:26:24.191 +05:00 [DBG] Executing DbCommand [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = Boolean), @p1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Users] SET [IsOnline] = @p0, [LastSeen] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+2026-04-19 15:26:24.197 +05:00 [INF] Executed DbCommand (6ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = Boolean), @p1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Users] SET [IsOnline] = @p0, [LastSeen] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+2026-04-19 15:26:24.197 +05:00 [DBG] Closing data reader to 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:26:24.197 +05:00 [DBG] A data reader for 'ChatAppDb' on server 'DESKTOP-USMAN' is being disposed after spending 0ms reading results.
+2026-04-19 15:26:24.197 +05:00 [DBG] Closing connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:26:24.197 +05:00 [DBG] Closed connection to database 'ChatAppDb' on server 'DESKTOP-USMAN' (0ms).
+2026-04-19 15:26:24.197 +05:00 [DBG] An entity of type 'User' tracked by 'AppDbContext' changed state from '"Modified"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-04-19 15:26:24.197 +05:00 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-04-19 15:26:24.197 +05:00 [DBG] 'AppDbContext' disposed.
+2026-04-19 15:26:24.198 +05:00 [DBG] Disposing connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 15:26:24.198 +05:00 [DBG] Disposed connection to database '' on server '' (0ms).
+2026-04-19 15:26:24.198 +05:00 [DBG] OnConnectedAsync ending.
+2026-04-19 15:26:24.198 +05:00 [DBG] Removing connection HIbPQzeOzm5SSsXwTUdaNA from the list of connections.
+2026-04-19 15:26:24.198 +05:00 [INF] Executed endpoint '/hubs/chat'
+2026-04-19 15:26:24.198 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5055/hubs/chat?id=HIbPQzeOzm5SSsXwTUdaNA&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6ImRjMjZkOGNiLTI3MzItNDBhZi1iOGY3LWQ0ZDYzNzc5NzdiMyIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWUiOiJ0ZXN0IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoidGVzdEBjaGF0YXBwLmNvbSIsImp0aSI6ImU5Y2VlNjczLTFhNWYtNGJlNC04ZTBiLWFmYWI2Nzk2MTNiOCIsImV4cCI6MTc3NzExMDY3NCwiaXNzIjoiQ2hhdEFwcC5BUEkiLCJhdWQiOiJDaGF0QXBwLkNsaWVudCJ9.alk7flY-lL5235guLG1rHDM2QjCKBz9ECrqs2l_sKXY - 101 null null 1357440.79ms
+2026-04-19 15:26:24.198 +05:00 [DBG] Connection id "0HNKT6GPK039Q" stopped.
+2026-04-19 17:36:49.029 +05:00 [DBG] Connection id "0HNKT6GPK039R" accepted.
+2026-04-19 17:36:49.029 +05:00 [DBG] Connection id "0HNKT6GPK039R" started.
+2026-04-19 17:36:49.029 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5055/hubs/chat/negotiate?negotiateVersion=1 - null null
+2026-04-19 17:36:49.029 +05:00 [DBG] 1 candidate(s) found for the request path '/hubs/chat/negotiate'
+2026-04-19 17:36:49.029 +05:00 [DBG] Request matched endpoint '/hubs/chat/negotiate'
+2026-04-19 17:36:49.029 +05:00 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-04-19 17:36:49.029 +05:00 [DBG] The request has an origin header: 'http://localhost:4200'.
+2026-04-19 17:36:49.029 +05:00 [INF] CORS policy execution successful.
+2026-04-19 17:36:49.029 +05:00 [DBG] The request is a preflight request.
+2026-04-19 17:36:49.029 +05:00 [DBG] Connection id "0HNKT6GPK039R" completed keep alive response.
+2026-04-19 17:36:49.030 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5055/hubs/chat/negotiate?negotiateVersion=1 - 204 null null 0.5322ms
+2026-04-19 17:36:49.095 +05:00 [DBG] Connection id "0HNKT6GPK039S" accepted.
+2026-04-19 17:36:49.096 +05:00 [DBG] Connection id "0HNKT6GPK039S" started.
+2026-04-19 17:36:49.097 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5055/hubs/chat/negotiate?negotiateVersion=1 - null 0
+2026-04-19 17:36:49.097 +05:00 [DBG] 1 candidate(s) found for the request path '/hubs/chat/negotiate'
+2026-04-19 17:36:49.097 +05:00 [DBG] Request matched endpoint '/hubs/chat/negotiate'
+2026-04-19 17:36:49.097 +05:00 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-04-19 17:36:49.097 +05:00 [DBG] The request has an origin header: 'http://localhost:4200'.
+2026-04-19 17:36:49.097 +05:00 [INF] CORS policy execution successful.
+2026-04-19 17:36:49.098 +05:00 [DBG] Successfully validated the token.
+2026-04-19 17:36:49.098 +05:00 [DBG] AuthenticationScheme: Bearer was successfully authenticated.
+2026-04-19 17:36:49.098 +05:00 [DBG] Authorization was successful.
+2026-04-19 17:36:49.098 +05:00 [INF] Executing endpoint '/hubs/chat/negotiate'
+2026-04-19 17:36:49.098 +05:00 [DBG] New connection dI3L8y7W2vbAmnBiwT5h2g created.
+2026-04-19 17:36:49.098 +05:00 [DBG] Sending negotiation response.
+2026-04-19 17:36:49.153 +05:00 [INF] Executed endpoint '/hubs/chat/negotiate'
+2026-04-19 17:36:49.153 +05:00 [DBG] Connection id "0HNKT6GPK039S" completed keep alive response.
+2026-04-19 17:36:49.153 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5055/hubs/chat/negotiate?negotiateVersion=1 - 200 316 application/json 55.7858ms
+2026-04-19 17:36:50.241 +05:00 [DBG] Connection id "0HNKT6GPK039S" received FIN.
+2026-04-19 17:36:50.241 +05:00 [DBG] Connection id "0HNKT6GPK039R" received FIN.
+2026-04-19 17:36:50.241 +05:00 [DBG] Connection id "0HNKT6GPK039S" disconnecting.
+2026-04-19 17:36:50.242 +05:00 [DBG] Connection id "0HNKT6GPK039S" stopped.
+2026-04-19 17:36:50.242 +05:00 [DBG] Connection id "0HNKT6GPK039R" disconnecting.
+2026-04-19 17:36:50.242 +05:00 [DBG] Connection id "0HNKT6GPK039R" stopped.
+2026-04-19 17:36:50.242 +05:00 [DBG] Connection id "0HNKT6GPK039S" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-04-19 17:36:50.242 +05:00 [DBG] Connection id "0HNKT6GPK039R" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-04-19 17:36:55.361 +05:00 [DBG] Connection id "0HNKT6GPK039T" accepted.
+2026-04-19 17:36:55.361 +05:00 [DBG] Connection id "0HNKT6GPK039T" started.
+2026-04-19 17:36:55.361 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5055/hubs/chat?id=qVva1nlvlrlwWFYO1Vy6VQ&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6ImRjMjZkOGNiLTI3MzItNDBhZi1iOGY3LWQ0ZDYzNzc5NzdiMyIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWUiOiJ0ZXN0IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoidGVzdEBjaGF0YXBwLmNvbSIsImp0aSI6ImU5Y2VlNjczLTFhNWYtNGJlNC04ZTBiLWFmYWI2Nzk2MTNiOCIsImV4cCI6MTc3NzExMDY3NCwiaXNzIjoiQ2hhdEFwcC5BUEkiLCJhdWQiOiJDaGF0QXBwLkNsaWVudCJ9.alk7flY-lL5235guLG1rHDM2QjCKBz9ECrqs2l_sKXY - null null
+2026-04-19 17:36:55.362 +05:00 [DBG] 1 candidate(s) found for the request path '/hubs/chat'
+2026-04-19 17:36:55.362 +05:00 [DBG] Request matched endpoint '/hubs/chat'
+2026-04-19 17:36:55.362 +05:00 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-04-19 17:36:55.362 +05:00 [DBG] The request has an origin header: 'http://localhost:4200'.
+2026-04-19 17:36:55.362 +05:00 [INF] CORS policy execution successful.
+2026-04-19 17:36:55.362 +05:00 [DBG] Successfully validated the token.
+2026-04-19 17:36:55.362 +05:00 [DBG] AuthenticationScheme: Bearer was successfully authenticated.
+2026-04-19 17:36:55.363 +05:00 [DBG] Authorization was successful.
+2026-04-19 17:36:55.363 +05:00 [INF] Executing endpoint '/hubs/chat'
+2026-04-19 17:36:55.363 +05:00 [DBG] Establishing new connection.
+2026-04-19 17:36:55.363 +05:00 [DBG] Socket opened using Sub-Protocol: 'null'.
+2026-04-19 17:36:55.363 +05:00 [DBG] OnConnectedAsync started.
+2026-04-19 17:36:55.397 +05:00 [DBG] Found protocol implementation for requested protocol: json.
+2026-04-19 17:36:55.398 +05:00 [DBG] Completed connection handshake. Using HubProtocol 'json'.
+2026-04-19 17:36:55.399 +05:00 [DBG] Entity Framework Core 8.0.10 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.10' with options: None
+2026-04-19 17:36:55.400 +05:00 [DBG] Creating DbConnection.
+2026-04-19 17:36:55.400 +05:00 [DBG] Created DbConnection. (0ms).
+2026-04-19 17:36:55.400 +05:00 [DBG] Opening connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 17:36:55.400 +05:00 [DBG] Opened connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 17:36:55.400 +05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-04-19 17:36:55.400 +05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 17:36:55.400 +05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 17:36:55.400 +05:00 [DBG] Executing DbCommand [Parameters=[@__get_Item_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[AvatarColor], [u].[CreatedAt], [u].[Email], [u].[IsOnline], [u].[LastSeen], [u].[PasswordHash], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__get_Item_0
+2026-04-19 17:36:55.413 +05:00 [INF] Executed DbCommand (13ms) [Parameters=[@__get_Item_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[AvatarColor], [u].[CreatedAt], [u].[Email], [u].[IsOnline], [u].[LastSeen], [u].[PasswordHash], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__get_Item_0
+2026-04-19 17:36:55.413 +05:00 [DBG] Context 'AppDbContext' started tracking 'User' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-04-19 17:36:55.414 +05:00 [DBG] Closing data reader to 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 17:36:55.414 +05:00 [DBG] A data reader for 'ChatAppDb' on server 'DESKTOP-USMAN' is being disposed after spending 0ms reading results.
+2026-04-19 17:36:55.414 +05:00 [DBG] Closing connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 17:36:55.414 +05:00 [DBG] Closed connection to database 'ChatAppDb' on server 'DESKTOP-USMAN' (0ms).
+2026-04-19 17:36:55.414 +05:00 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-04-19 17:36:55.414 +05:00 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-04-19 17:36:55.414 +05:00 [DBG] The unchanged property 'User.IsOnline' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-04-19 17:36:55.414 +05:00 [DBG] An entity of type 'User' tracked by 'AppDbContext' changed state from '"Unchanged"' to '"Modified"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-04-19 17:36:55.414 +05:00 [DBG] The unchanged property 'User.LastSeen' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-04-19 17:36:55.414 +05:00 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-04-19 17:36:55.415 +05:00 [DBG] Opening connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 17:36:55.415 +05:00 [DBG] Opened connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 17:36:55.415 +05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-04-19 17:36:55.415 +05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 17:36:55.415 +05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 17:36:55.415 +05:00 [DBG] Executing DbCommand [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = Boolean), @p1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Users] SET [IsOnline] = @p0, [LastSeen] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+2026-04-19 17:36:55.430 +05:00 [INF] Executed DbCommand (15ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = Boolean), @p1='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Users] SET [IsOnline] = @p0, [LastSeen] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+2026-04-19 17:36:55.430 +05:00 [DBG] Closing data reader to 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 17:36:55.430 +05:00 [DBG] A data reader for 'ChatAppDb' on server 'DESKTOP-USMAN' is being disposed after spending 0ms reading results.
+2026-04-19 17:36:55.430 +05:00 [DBG] Closing connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 17:36:55.430 +05:00 [DBG] Closed connection to database 'ChatAppDb' on server 'DESKTOP-USMAN' (0ms).
+2026-04-19 17:36:55.430 +05:00 [DBG] An entity of type 'User' tracked by 'AppDbContext' changed state from '"Modified"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-04-19 17:36:55.431 +05:00 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-04-19 17:36:55.431 +05:00 [DBG] Opening connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 17:36:55.431 +05:00 [DBG] Opened connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 17:36:55.431 +05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-04-19 17:36:55.431 +05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 17:36:55.431 +05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-04-19 17:36:55.431 +05:00 [DBG] Executing DbCommand [Parameters=[@__userId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT CONVERT(varchar(36), [g].[GroupId])
+FROM [GroupMembers] AS [g]
+WHERE [g].[UserId] = @__userId_0
+2026-04-19 17:36:55.435 +05:00 [INF] Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT CONVERT(varchar(36), [g].[GroupId])
+FROM [GroupMembers] AS [g]
+WHERE [g].[UserId] = @__userId_0
+2026-04-19 17:36:55.436 +05:00 [DBG] Closing data reader to 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 17:36:55.436 +05:00 [DBG] A data reader for 'ChatAppDb' on server 'DESKTOP-USMAN' is being disposed after spending 0ms reading results.
+2026-04-19 17:36:55.436 +05:00 [DBG] Closing connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 17:36:55.436 +05:00 [DBG] Closed connection to database 'ChatAppDb' on server 'DESKTOP-USMAN' (0ms).
+2026-04-19 17:36:55.436 +05:00 [DBG] 'AppDbContext' disposed.
+2026-04-19 17:36:55.436 +05:00 [DBG] Disposing connection to database 'ChatAppDb' on server 'DESKTOP-USMAN'.
+2026-04-19 17:36:55.436 +05:00 [DBG] Disposed connection to database '' on server '' (0ms).

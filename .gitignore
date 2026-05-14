@@ -1,0 +1,25 @@
+# Node
+node_modules/
+dist/
+
+# Angular
+.angular/
+coverage/
+
+# .NET
+bin/
+obj/
+.vs/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
