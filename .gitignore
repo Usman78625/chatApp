@@ -23,7 +23,3 @@ Thumbs.db
 
 # Environment
 .env
-
-frontend/node_modules/
-frontend/dist/
-backend/.vs/
